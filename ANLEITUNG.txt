@@ -1,0 +1,2 @@
+Version 0.3 – interne Mängelerfassung, kein amtlicher HU-Bericht.
+Alle Dateien gemeinsam auf einen HTTPS-Webserver hochladen. index.html in Safari öffnen, Teilen > Zum Home-Bildschirm. Online starten und auf Offline-Cache bereit warten. Danach im Flugmodus testen. Regelmäßig Excel exportieren; Browserdaten können gelöscht werden. Diktat über Apple-Tastatur. Katalog ist ein eigener, nicht amtlich geprüfter Entwurf. Keine Fotos.
